@@ -1,0 +1,5 @@
+#
+# Este proyecto sólo usa la librería estándar de Python.
+# El archivo se incluye para poder ampliar dependencias en el futuro.
+#
+
