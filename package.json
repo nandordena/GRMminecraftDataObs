@@ -1,11 +1,12 @@
 {
-  "name": "speedometer-minecraft-obs",
+  "name": "minecraft-data-reader",
   "version": "1.0.0",
-  "description": "Herramienta para leer archivos .dat de Minecraft (datos de usuario) para speedometer / overlays.",
+  "description": "Lector y registrador configurable de datos de archivos .dat de Minecraft Java.",
   "main": "index.js",
   "type": "module",
   "scripts": {
     "leer:userdat": "node ./datReader/readUserDat.js",
+    "leer:setup": "node ./readFromSetup.js",
     "start:capture": "node ./startCapture.js"
   },
   "keywords": [
